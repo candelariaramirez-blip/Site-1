@@ -1,0 +1,36 @@
+
+h1{
+	color: #606C38;
+}
+
+body{
+	background-color: #FAE588;
+}
+
+P{
+	color: #196e45;
+}
+
+.blackparagraph{
+	color: #000000;
+}
+
+table, td{
+	border-style: dotted;
+}
+table{
+	border-width: 2px;
+	border-color: #606C38;
+	margin-left: auto;
+	margin-right: auto;
+}
+td{
+	border-width: 2px;
+	border-color: #606C38;
+}
+body{
+	background-image: url("foto tini.jpg") ;
+	background-size: 300px;
+	background-repeat: no-repeat;
+	background-position: left top;
+}
