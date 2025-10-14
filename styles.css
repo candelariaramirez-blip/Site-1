@@ -4,7 +4,7 @@ h1{
 }
 
 body{
-	background-color: #FAE588;
+	background-color: #f5cee2;
 }
 
 P{
@@ -32,5 +32,34 @@ body{
 	background-image: url("foto tini.jpg") ;
 	background-size: 300px;
 	background-repeat: no-repeat;
-	background-position: left top;
+	background-position: right top;
+}
+
+img{
+	border-radius: 25px;
+}
+
+img:hover{
+	opacity: 0.75;
+}
+
+ul{
+	list-style-type: none;
+	background-color: #cdb1fa;
+	overflow: hidden;
+}
+li a{
+	float: left;
+	display: block;
+	width: 70px;
+	background-color: #cdb1fa;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+}
+li a:hover{
+	background-color: #f7d6cb;
+}
+.active{
+	border-bottom: 2px solid #999;
 }
