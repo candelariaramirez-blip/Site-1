@@ -1,65 +1,87 @@
 
-h1{
-	color: #606C38;
-}
-
 body{
-	background-color: #f5cee2;
+	background-color: #b490fe;
 }
-
-P{
-	color: #196e45;
-}
-
-.blackparagraph{
-	color: #000000;
-}
-
-table, td{
-	border-style: dotted;
-}
-table{
-	border-width: 2px;
-	border-color: #606C38;
-	margin-left: auto;
-	margin-right: auto;
-}
-td{
-	border-width: 2px;
-	border-color: #606C38;
-}
-body{
-	background-image: url("foto tini.jpg") ;
-	background-size: 300px;
-	background-repeat: no-repeat;
-	background-position: right top;
-}
-
-img{
-	border-radius: 25px;
-}
-
-img:hover{
-	opacity: 0.75;
-}
-
 ul{
 	list-style-type: none;
-	background-color: #cdb1fa;
+	background-color: #b490fe;
 	overflow: hidden;
 }
 li a{
 	float: left;
 	display: block;
 	width: 70px;
-	background-color: #cdb1fa;
+	background-color: #b490fe;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+
+}
+li a:hover{
+	background-color: #ddff8f;
+}
+
+.active{
+	border-bottom: 2px solid #999;
+}
+li a{
+	float: left;
+	display: block;
+	width: 150px;
+	background-color: #b490fe;
 	text-align: center;
 	padding: 15px 15px;
 	text-decoration: none;
 }
+img:hover{
+	opacity: 0.75;
+}
 li a:hover{
-	background-color: #f7d6cb;
+	background-color: #ddff8f;
 }
 .active{
 	border-bottom: 2px solid #999;
+}
+
+.aboutUs{
+	background-color: #FFFFFF;
+}
+.aboutUs ul{
+	list-style-type: none;
+	background-color: #DDFF8F;
+	overflow: hidden;
+}
+.aboutUs li a{
+	float: left;
+	display: block;
+	width: 70px;
+	background-color: #DDFF8F;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+}
+.aboutUs li a:hover{
+	opacity: 0.75;
+}
+.reviews ul{
+	list-style-type: none;
+	background-color: #DDFF8F;
+	overflow: hidden;
+}
+.reviews li a{
+	float: left;
+	display: block;
+	width: 70px;
+	background-color: #DDFF8F;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+}
+.reviews li a:hover{
+	background-color:#b490fe;
+}
+.dogs body{
+	background-image: url("fondo.png") ;
+	background-size:1500px;
+	background-position: center;
 }
